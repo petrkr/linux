@@ -124,6 +124,10 @@
 	status = "okay";
 };
 
+&jpe {
+	status = "okay";
+};
+
 &pinctrl {
 	pinctrl-names = "default";
 	pinctrl-0 = <&sr0_pins>;

@@ -451,4 +451,12 @@
 			};
 		};
 	};
+
+	jpe: video-codec@2c4000 {
+		compatible = "sstar,ssc338q-jpe";
+		reg = <0x2c4000 0x200>;
+		interrupts-extended = <&intc_irq GIC_SPI 29 IRQ_TYPE_LEVEL_HIGH>;
+		clocks = <&clkgen SSC338Q_CLKGEN_JPE>;
+		status = "disabled";
+	};
 };
