@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: GPL-2.0-only
+
+comment "SigmaStar media platform drivers"
+
+source "drivers/media/platform/sigmastar/sstar-jpe/Kconfig"

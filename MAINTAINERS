@@ -3705,6 +3705,7 @@ F:	Documentation/devicetree/bindings/clock/sstar,ssc338q-clkgen.yaml
 F:	Documentation/devicetree/bindings/dma/sstar,ssc338q-bdma.yaml
 F:	Documentation/devicetree/bindings/i2c/sstar,ssc338q-i2c.yaml
 F:	Documentation/devicetree/bindings/iio/adc/sstar,ssc338q-sar-adc.yaml
+F:	Documentation/devicetree/bindings/media/sstar,ssc338q-jpe.yaml
 F:	Documentation/devicetree/bindings/mmc/sstar,ssc338q-fcie.yaml
 F:	Documentation/devicetree/bindings/nvmem/sstar,ssc338q-otp.yaml
 F:	Documentation/devicetree/bindings/phy/sstar,ssc338q-usb2-phy.yaml
@@ -3720,6 +3721,7 @@ F:	drivers/clk/mstar/clk-ssc338q-clkgen.c
 F:	drivers/dma/sstar-bdma.c
 F:	drivers/i2c/busses/i2c-sstar.c
 F:	drivers/iio/adc/sstar-sar-adc.c
+F:	drivers/media/platform/sigmastar/
 F:	drivers/mmc/host/sstar-fcie.c
 F:	drivers/net/phy/sstar-ephy.c
 F:	drivers/nvmem/sstar-otp.c

@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config VIDEO_SSTAR_JPE
+	tristate "SigmaStar JPEG encoder driver"
+	depends on V4L_MEM2MEM_DRIVERS
+	depends on VIDEO_DEV && OF
+	depends on ARCH_MSTARV7 || COMPILE_TEST
+	select VIDEOBUF2_DMA_CONTIG
+	select V4L2_MEM2MEM_DEV
+	select V4L2_JPEG_HELPER
+	help
+	  Video4Linux2 memory-to-memory driver for the baseline JPEG encoder
+	  of the SigmaStar SSC338Q SoC. It encodes NV12 (4:2:0) and YUYV
+	  (4:2:2) frames to JPEG and MJPEG with a selectable compression
+	  quality.
+
+	  To compile this driver as a module, choose M here: the module
+	  will be called sstar-jpe.
