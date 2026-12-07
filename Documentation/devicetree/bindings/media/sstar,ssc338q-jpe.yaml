@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: (GPL-2.0-only OR BSD-2-Clause)
+%YAML 1.2
+---
+$id: http://devicetree.org/schemas/media/sstar,ssc338q-jpe.yaml#
+$schema: http://devicetree.org/meta-schemas/core.yaml#
+
+title: SigmaStar SSC338Q JPEG encoder
+
+maintainers:
+  - Petr Kracík <petrkr@petrkr.net>
+
+description:
+  The JPEG encoder (JPE) of the SigmaStar SSC338Q (Infinity6E) SoC encodes
+  NV12 and YUYV frames in memory to baseline JPEG. It writes the entropy
+  coded data, the header of the JPEG is written by the driver.
+
+properties:
+  compatible:
+    const: sstar,ssc338q-jpe
+
+  reg:
+    maxItems: 1
+
+  interrupts:
+    maxItems: 1
+
+  clocks:
+    maxItems: 1
+
+required:
+  - compatible
+  - reg
+  - interrupts
+  - clocks
+
+additionalProperties: false
+
+examples:
+  - |
+    #include <dt-bindings/clock/sstar,ssc338q-clkgen.h>
+    #include <dt-bindings/interrupt-controller/arm-gic.h>
+
+    video-codec@2c4000 {
+        compatible = "sstar,ssc338q-jpe";
+        reg = <0x2c4000 0x200>;
+        interrupts = <GIC_SPI 29 IRQ_TYPE_LEVEL_HIGH>;
+        clocks = <&clkgen SSC338Q_CLKGEN_JPE>;
+    };
